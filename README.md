@@ -667,19 +667,19 @@ paper, and the paper’s numbers are the correct ones.
 
 | Item      | Value                  |
 |:----------|:-----------------------|
-| R version | 4.6.2                  |
+| R version | 4.6.1                  |
 | Platform  | aarch64-apple-darwin23 |
-| Date run  | 2026-11-13             |
+| Date run  | 2026-12-16             |
 
-| Package   | Version |
-|:----------|:--------|
-| estimatr  | 2.0.1   |
-| metafor   | 5.2.1   |
-| dplyr     | 1.2.1   |
-| ggplot2   | 4.0.3   |
-| tidyr     | 1.3.2   |
-| purrr     | 1.2.2   |
-| here      | 1.0.2   |
-| gridExtra | 2.3.1   |
+| Package   | Version    |
+|:----------|:-----------|
+| estimatr  | 2.0.1.9000 |
+| metafor   | 5.0.1      |
+| dplyr     | 1.2.1      |
+| ggplot2   | 4.0.3      |
+| tidyr     | 1.3.2      |
+| purrr     | 1.2.2      |
+| here      | 1.0.2      |
+| gridExtra | 2.3        |
 
 Package versions used for the run behind this report.
